@@ -620,6 +620,10 @@ class GenerationController(
         BrowserUtil.browse(Product.HOMEPAGE)
     }
 
+    fun openSponsor() {
+        BrowserUtil.browse(Product.SPONSOR_URL)
+    }
+
     private fun ensureConsent(prepared: PreparedGeneration, token: CancellationToken): Boolean {
         val url = evaluateUrl(
             prepared.profile.baseUrl,

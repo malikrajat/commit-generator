@@ -148,3 +148,6 @@ Version 1 does not read IDE proxy settings. Use a local model or a reachable end
 - **Show Diagnostics** reports IDE build, Git repositories, profiles, mode, and consent count.
 - **Details** on the result reports warnings, omitted files, coverage, and usage.
 - The IDE log contains metadata only, never prompts or diffs.
+- **Sponsor on GitHub** opens the author's GitHub Sponsors page. Use the Sponsor button in the
+  tool window or settings, **Tools | Commit Generator | Sponsor on GitHub**, or
+  **Commit Generator: Sponsor on GitHub** from **Find Action**.

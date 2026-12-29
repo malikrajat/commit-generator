@@ -1,10 +1,12 @@
 package com.rajatmalik.commitgenerator.ui.actions
 
+import com.intellij.ide.BrowserUtil
 import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent
 import com.intellij.openapi.project.DumbAware
 import com.intellij.openapi.project.Project
+import com.rajatmalik.commitgenerator.core.Product
 import com.rajatmalik.commitgenerator.services.CommitGeneratorProjectService
 import com.rajatmalik.commitgenerator.services.commitGeneratorProject
 
@@ -190,5 +192,13 @@ class ShowDiagnosticsAction : CommitGeneratorAction("Show Diagnostics") {
 class OpenSettingsAction : CommitGeneratorAction("Open Commit Generator Settings") {
     override fun perform(project: Project, service: CommitGeneratorProjectService, e: AnActionEvent) {
         service.generationController.openSettings()
+    }
+}
+
+class SponsorAction : AnAction("Sponsor on GitHub"), DumbAware {
+    override fun getActionUpdateThread(): ActionUpdateThread = ActionUpdateThread.BGT
+
+    override fun actionPerformed(e: AnActionEvent) {
+        BrowserUtil.browse(Product.SPONSOR_URL)
     }
 }

@@ -15,6 +15,7 @@ object Product {
     const val VERSION: String = "1.1.0"
     const val VENDOR: String = "Rajat Malik"
     const val HOMEPAGE: String = "https://github.com/malikrajat/commit-generator"
+    const val SPONSOR_URL: String = "https://github.com/sponsors/malikrajat"
     const val SUPPORT_URL: String = "$HOMEPAGE/issues"
     const val PRIVACY_URL: String = "$HOMEPAGE/blob/main/PRIVACY.md"
     const val SECURITY_URL: String = "$HOMEPAGE/blob/main/SECURITY.md"
@@ -53,5 +54,6 @@ object Product {
         const val REVOKE_CONSENT = "CommitGenerator.RevokeConsent"
         const val SHOW_DIAGNOSTICS = "CommitGenerator.ShowDiagnostics"
         const val OPEN_SETTINGS = "CommitGenerator.OpenSettings"
+        const val SPONSOR = "CommitGenerator.Sponsor"
     }
 }

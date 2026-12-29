@@ -133,6 +133,7 @@ class CommitGeneratorToolWindowPanel(private val project: Project) : JPanel(Bord
             .row(title)
             .row(subtitle, 3)
             .row(subtitle2, 1)
+            .row(buttonRow(SponsorButton { controller.openSponsor() }), 8)
 
         val icon = productIcon()
         val heading = JPanel(BorderLayout(10, 0)).apply {

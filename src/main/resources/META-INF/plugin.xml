@@ -195,6 +195,11 @@ PhpStorm, PyCharm, GoLand, RubyMine, CLion, Rider, DataGrip, DataSpell, and Rust
                 class="com.rajatmalik.commitgenerator.ui.actions.OpenSettingsAction"
                 text="Open Commit Generator Settings"
                 description="Open the Commit Generator settings page"/>
+        <action id="CommitGenerator.Sponsor"
+                class="com.rajatmalik.commitgenerator.ui.actions.SponsorAction"
+                text="Sponsor on GitHub"
+                description="Open GitHub Sponsors to support Commit Generator development"
+                icon="/icons/sponsor.svg"/>
 
         <group id="CommitGenerator.Menu"
                text="Commit Generator"
@@ -229,6 +234,8 @@ PhpStorm, PyCharm, GoLand, RubyMine, CLion, Rider, DataGrip, DataSpell, and Rust
             <reference ref="CommitGenerator.RevokeConsent"/>
             <reference ref="CommitGenerator.ShowDiagnostics"/>
             <reference ref="CommitGenerator.OpenSettings"/>
+            <separator/>
+            <reference ref="CommitGenerator.Sponsor"/>
         </group>
     </actions>
 </idea-plugin>

@@ -15,8 +15,10 @@ import com.rajatmalik.commitgenerator.core.domain.GenerationMode
 import com.rajatmalik.commitgenerator.core.domain.LogLevel
 import com.rajatmalik.commitgenerator.core.domain.OutputAttribution
 import com.rajatmalik.commitgenerator.core.domain.OverwriteDraft
+import com.rajatmalik.commitgenerator.ui.SponsorButton
 import java.awt.BorderLayout
 import java.awt.Dimension
+import java.awt.FlowLayout
 import javax.swing.DefaultListCellRenderer
 import javax.swing.JComponent
 import javax.swing.JList
@@ -167,6 +169,17 @@ class CommitGeneratorSettingsPanel : JPanel(BorderLayout()) {
             .addComponent(statusBar)
             .addLabeledComponent("Log level", logLevel)
             .addComponent(JBLabel("Provider profiles, API keys, and connection tests are managed in the Commit Generator tool window."))
+            .addSeparator()
+            .addComponent(JBLabel("<html><b>Support</b></html>"))
+            .addComponent(
+                JBLabel("Commit Generator is free and open source. If it saves you time, you can sponsor its development on GitHub."),
+            )
+            .addComponent(
+                JPanel(FlowLayout(FlowLayout.LEFT, 0, 0)).apply {
+                    isOpaque = false
+                    add(SponsorButton())
+                },
+            )
             .panel
 
         val scroll = JBScrollPane(form).apply {
